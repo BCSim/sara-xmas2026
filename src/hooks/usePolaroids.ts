@@ -264,13 +264,13 @@ export function usePolaroids(
     const newId = `c_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`;
     const newItem: PolaroidItem = {
       id: newId,
-      dateLabel: 'HKGAI',
+      dateLabel: 'Sara',
       caption: `新增里程碑 ${String(nextIdx).padStart(2, '0')}`,
       theme: 'community',
       isCustom: false,
       imageDataUrl: createMilestoneArtworkDataUrl(
         nextIdx + 100,
-        'HKGAI',
+        'Sara',
         `新增里程碑 ${String(nextIdx).padStart(2, '0')}`,
         'community',
         nextIdx

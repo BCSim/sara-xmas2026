@@ -149,7 +149,7 @@ function drawThemeEmblem(
 
 function wrapCanvasText(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): string[] {
   const chars = Array.from(text.trim());
-  if (chars.length === 0) return ['HKGAI 里程碑'];
+  if (chars.length === 0) return [' '];
   const lines: string[] = [];
   let current = '';
   for (const ch of chars) {
@@ -311,7 +311,7 @@ export function renderPolaroidFrontCanvas(
   ctx.lineWidth = 2;
   ctx.strokeRect(padX, padTop, photoSize, photoSize);
 
-  const safeText = caption.trim() || 'HKGAI 里程碑';
+  const safeText = caption || 'Sara';
   ctx.fillStyle = '#36291a';
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
@@ -326,5 +326,5 @@ export function renderPolaroidFrontCanvas(
 
   ctx.fillStyle = 'rgba(155, 114, 34, 0.78)';
   ctx.font = '600 13px Georgia, serif';
-  ctx.fillText(`${dateLabel}  ·  HKGAI`, w / 2, h - 22);
+  ctx.fillText(`${dateLabel}  ·  `, w / 2, h - 22);
 }

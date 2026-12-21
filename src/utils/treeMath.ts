@@ -55,7 +55,7 @@ export function extractDateLabelFromFilename(name: string): string {
   if (m8) return `${m8[1]} · ${m8[2]}`;
   const m6 = name.match(/^(\d{4})(\d{2})/);
   if (m6) return `${m6[1]} · ${m6[2]}`;
-  return 'HKGAI';
+  return ' ';
 }
 
 export function extractCaptionFromFilename(name: string): string {

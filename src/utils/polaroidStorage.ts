@@ -34,7 +34,7 @@ function hydrateRecords(records: PersistedPolaroidRecord[]): PolaroidItem[] {
   const presetMap = new Map(MILESTONE_PRESETS.map((p, i) => [p.id, { p, i }]));
   return records.slice(0, MAX_POLAROIDS).map((rec, idx) => {
     const found = presetMap.get(rec.id);
-    const dateLabel = rec.dateLabel || found?.p.dateLabel || 'HKGAI';
+    const dateLabel = rec.dateLabel || found?.p.dateLabel || 'Sara';
     const caption =
       typeof rec.caption === 'string' && rec.caption.trim()
         ? rec.caption.slice(0, MAX_CAPTION_LENGTH)
